@@ -95,7 +95,7 @@ I enjoy building hardware–software systems, from low-level embedded code and P
 
 ## 🎯 Goals
 
-My goal is to grow as an electronic engineer and join a high-level company where I can contribute to challenging projects in hardware engineering, embedded systems, digital design, FPGA, wireless technologies, IoT, or analog IC design.
+My goal is to grow as an electronic engineer and join a high-level company where I can contribute to challenging projects in digital design, FPGA, hardware engineering, embedded systems, wireless technologies, IoT, or analog IC design.
 
 ---
 
