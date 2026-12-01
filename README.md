@@ -8,10 +8,10 @@ I enjoy building hardware–software systems, from low-level embedded code and P
 
 ## 🔧 Technical Interests
 
-- Embedded Systems & Firmware
-- Wireless & IoT Devices
 - Digital Design & FPGA
 - Analog IC Design
+- Embedded Systems & Firmware
+- Wireless & IoT Devices
 - RF & Microwave Engineering
 - Networking & Distributed Systems
 - PCB Design & Circuit Simulation
